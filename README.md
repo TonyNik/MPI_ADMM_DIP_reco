@@ -1,7 +1,10 @@
 # MPI_ADMM_DIP_reco
 This is the repository for ADMM schemes for Magnetic Particle Imaging reconstruction. 
 
+Contact email: tonynikpl@phys.uoa.gr
 
-Note: System Matrices are too large to be uploaded in this repository. Test datasets can be distributed upon contacting the author via tonynikpl@phys.uoa.gr
+The code for this repository is under preparation. Working scripts are accessible by contacting the author.
 
-Repo is still under construction
+Note: System Matrices are too large to be uploaded in this repository. Test datasets are available upon contacting the author.
+
+Repo is still under construction...
